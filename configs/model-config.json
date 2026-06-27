@@ -13,7 +13,8 @@
         "voice-clone",
         "voice-design",
         "model-training"
-      ]
+      ],
+      "supportedLanguages": ["chinese", "english", "japanese"]
     }
   ],
   "speakers": []
